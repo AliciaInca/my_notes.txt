@@ -1,0 +1,26 @@
+# --------------------------------------------
+# Escritura y lectura de archivos de texto en Python
+# --------------------------------------------
+
+# 1. Escritura de Archivo de Texto
+
+# y escribimos al menos tres líneas de notas personales.
+with open('my_notes.txt', 'w') as archivo:
+    archivo.write("Aprender más sobre manejo de archivos en Python.\n")
+    archivo.write("Revisar los ejercicios de la clase pasada.\n")
+    archivo.write("Preparar preguntas para la tutoría del jueves.\n")
+# El archivo se cierra automáticamente al salir del bloque 'with'.
+
+# 2. Lectura de Archivo de Texto
+# Abrimos el archivo 'my_notes.txt' para leer su contenido.
+with open('my_notes.txt', 'r') as archivo:
+    print("Contenido del archivo 'my_notes.txt':\n")
+
+    # Usamos readline() para leer línea por línea
+    linea = archivo.readline()
+    while linea:
+        print(linea.strip())  # .strip() elimina los saltos de línea extra
+        linea = archivo.readline()
+
+# El archivo también se cierra automáticamente aquí.
+
